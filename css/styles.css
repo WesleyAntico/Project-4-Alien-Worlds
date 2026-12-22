@@ -233,6 +233,73 @@ main > h1 {
 }
 
 /* ================================
+   Proxima Centauri b Page
+   ================================ */
+
+.proxima-hero,
+.proxima-section {
+    padding: var(--section-spacing) var(--content-padding);
+}
+
+.proxima-intro {
+    width: 100%;
+    max-width: 960px;
+    margin-inline: auto;
+    padding: var(--section-spacing) var(--content-padding);
+}
+
+.proxima-intro h1 {
+    text-align: left;
+}
+
+.proxima-hero figure {
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+}
+
+.proxima-hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-large);
+    box-shadow: var(--box-shadow);
+}
+
+.proxima-hero figcaption {
+    margin-block-start: var(--space-2);
+}
+
+.proxima-resource-space {
+    width: 100%;
+    max-width: var(--page-width);
+    min-height: 8rem;
+    margin-inline: auto;
+}
+
+.proxima-video-section {
+    color: var(--greyscale-900);
+    background: var(--secondary-300);
+}
+
+.proxima-video-section a {
+    color: var(--action-900);
+}
+
+.proxima-video-section a:hover {
+    color: var(--action-800);
+}
+
+.proxima-video-space {
+    width: 100%;
+    max-width: 960px;
+    aspect-ratio: 16 / 9;
+    margin-inline: auto;
+    background: var(--secondary-800);
+    border-radius: var(--radius-large);
+}
+
+/* ================================
    About Page Sections
    ================================ */
 
