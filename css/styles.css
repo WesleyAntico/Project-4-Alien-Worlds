@@ -308,6 +308,91 @@ main > h1 {
 }
 
 /* ================================
+   TRAPPIST 1-e Page
+   ================================ */
+
+.trappist-intro,
+.trappist-section {
+    padding: var(--section-spacing) var(--content-padding);
+}
+
+.trappist-intro {
+    width: 100%;
+    max-width: 960px;
+    margin-inline: auto;
+}
+
+.trappist-intro h1 {
+    text-align: left;
+}
+
+.trappist-hero {
+    padding: var(--section-spacing) var(--content-padding);
+}
+
+.trappist-hero figure {
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+}
+
+.trappist-hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-large);
+    box-shadow: var(--box-shadow);
+}
+
+.trappist-hero figcaption {
+    margin-block-start: var(--space-2);
+}
+
+.trappist-copy-space {
+    min-height: 8rem;
+}
+
+.trappist-video-section {
+    color: var(--greyscale-900);
+    background: var(--secondary-300);
+}
+
+.trappist-video-space {
+    display: block;
+    width: 100%;
+    max-width: 960px;
+    aspect-ratio: 16 / 9;
+    margin-inline: auto;
+    border: 0;
+    border-radius: var(--radius-large);
+}
+
+.trappist-video-section > p {
+    width: 100%;
+    max-width: 960px;
+    margin: var(--space-2) auto 0;
+    text-align: center;
+}
+
+.trappist-video-section a {
+    color: var(--action-900);
+}
+
+.trappist-video-section a:hover {
+    color: var(--action-800);
+}
+
+.trappist-resource-content {
+    width: 100%;
+    max-width: var(--page-width);
+    margin-inline: auto;
+}
+
+.trappist-resource-space {
+    min-height: 6rem;
+}
+
+/* ================================
    About Page Sections
    ================================ */
 

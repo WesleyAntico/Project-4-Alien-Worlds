@@ -65,7 +65,6 @@ Replace both placeholder titles and filenames. Use a unique filename for each pa
 
 - Link to external web page on the planet. 
 
-List the interactive element under the page where it will appear.
 
 ## Navigation
 
