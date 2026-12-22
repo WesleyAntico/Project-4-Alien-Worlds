@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
+    <title>Basic Responsive Page</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <!-- add site wide header content here -->
+    </header>
+
+    <main id="main" tabindex="-1">
+        <!-- add main page content here -->
+        <p>This page is intentionally blank. Replace this paragraph with your own content.</p>
+    </main>
+
+    <footer class="site-footer">
+        <!-- add site-wide footer content here -->
+    </footer>
+
+    <!-- Leave this as the last thing before the closing /body tag -->
+        <!-- jQuery via CDN with modern dynamic fallback -->
+        <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+        <script>
+            if (!window.jQuery) {
+                const fallback = document.createElement('script');
+                fallback.src = 'js/vendor/jquery-4.1.0.min.js';
+                fallback.defer = true;
+                document.head.appendChild(fallback);
+            }
+        </script>
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

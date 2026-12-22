@@ -1,0 +1,81 @@
+/* 
+NOTE: A very minimal normalize set of styles is added. You can delete this if you are normalizing in another way.
+
+CSS has also been added for the skip link. Skip links are a good accessibility feature. 
+*/
+
+/* ================================
+   Minimal Normalize
+   Focus: layout consistency, box sizing, and responsive media.
+   ================================ */
+
+/* 1. Use border-box for everything
+   ----------------------------------
+   Makes sizing predictable: padding and border are included in the width and height.
+*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default body margin
+   ----------------------------------
+   Browsers add margin around <body>.
+   Clearing it gives clean layout control.
+   Remember to add it back to your design if it needs it!
+*/
+body {
+    margin: 0;
+}
+
+/* 3. Inherit fonts for SVG text
+   ----------------------------------
+   Helpful when using <svg> icons with text, without forcing a browser default font.
+*/
+svg {
+    font: inherit;
+}
+
+/* 4. Remove Gap below media
+   ----------------------------------
+   Remove the gap between audio, canvas, iframes,
+   images, videos and the bottom of their containers:
+   https://github.com/h5bp/html5-boilerplate/issues/440
+ */
+
+audio,
+canvas,
+iframe,
+img,
+svg,
+video {
+    vertical-align: middle;
+}
+
+/* 
+
+/* ==============================================================================
+    Skip link for keyboard accessibility 
+    The default styling hides this with transform and then shows it when it gets keyboard focus. 
+    You can change the colors padding etc. as you like.
+    ============================================================================= */
+
+.skip-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateY(-100%);
+    z-index: 1000;
+    padding: 0.5rem 1rem;
+    background-color: Canvas;
+    color: LinkText;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+/* ==============================================================================
+    Add your CSS here 
+    ============================================================================= */
