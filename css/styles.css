@@ -393,6 +393,91 @@ main > h1 {
 }
 
 /* ================================
+   LHS 1140 b Page
+   ================================ */
+
+.lhs-intro,
+.lhs-section {
+    padding: var(--section-spacing) var(--content-padding);
+}
+
+.lhs-intro {
+    width: 100%;
+    max-width: 960px;
+    margin-inline: auto;
+}
+
+.lhs-intro h1 {
+    text-align: left;
+}
+
+.lhs-copy-space {
+    min-height: 8rem;
+}
+
+.lhs-hero {
+    padding: var(--section-spacing) var(--content-padding);
+}
+
+.lhs-hero figure {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.lhs-hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-large);
+    box-shadow: var(--box-shadow);
+}
+
+.lhs-hero figcaption {
+    margin-block-start: var(--space-2);
+}
+
+.lhs-video-section {
+    color: var(--greyscale-900);
+    background: var(--secondary-300);
+}
+
+.lhs-video-space {
+    display: block;
+    width: 100%;
+    max-width: 960px;
+    aspect-ratio: 16 / 9;
+    margin-inline: auto;
+    border: 0;
+    border-radius: var(--radius-large);
+}
+
+.lhs-video-section > p {
+    width: 100%;
+    max-width: 960px;
+    margin: var(--space-2) auto 0;
+    text-align: center;
+}
+
+.lhs-video-section a {
+    color: var(--action-900);
+}
+
+.lhs-video-section a:hover {
+    color: var(--action-800);
+}
+
+.lhs-resource-content {
+    width: 100%;
+    max-width: var(--page-width);
+    margin-inline: auto;
+}
+
+.lhs-resource-space {
+    min-height: 6rem;
+}
+
+/* ================================
    About Page Sections
    ================================ */
 
