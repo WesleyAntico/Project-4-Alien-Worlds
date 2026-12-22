@@ -79,3 +79,195 @@ video {
 /* ==============================================================================
     Add your CSS here 
     ============================================================================= */
+
+/* ================================
+   Site Header and Navigation
+   ================================ */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.site-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--space-16);
+    padding: var(--space-4) var(--content-padding);
+    background: var(--nav-background);
+}
+
+.site-header .site-title {
+    color: var(--brand-300);
+    font-family: var(--headings-family);
+    font-weight: var(--headings-weight);
+    text-decoration: none;
+}
+
+.site-header .site-title:hover {
+    color: var(--nav-hover);
+}
+
+.site-menu {
+    position: relative;
+}
+
+.site-menu summary {
+    display: grid;
+    place-items: center;
+    width: var(--space-12);
+    height: var(--space-12);
+    border-radius: var(--radius-small);
+    cursor: pointer;
+    list-style: none;
+}
+
+.site-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.site-menu summary:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+.menu-icon {
+    display: grid;
+    gap: var(--space-1);
+    width: var(--space-6);
+}
+
+.menu-icon span {
+    display: block;
+    height: 2px;
+    background: var(--nav-text);
+    border-radius: 2px;
+}
+
+.site-nav {
+    position: absolute;
+    top: calc(100% + var(--space-2));
+    right: 0;
+    display: grid;
+    min-width: max-content;
+    gap: var(--space-1);
+    padding: var(--space-3);
+    background: var(--nav-background);
+    border-radius: var(--radius-small);
+    box-shadow: var(--box-shadow);
+}
+
+.site-nav a {
+    color: var(--nav-text);
+    padding: var(--space-2) var(--space-3);
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    color: var(--nav-hover);
+}
+
+.desktop-nav {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .site-header {
+        padding-inline: var(--content-padding);
+    }
+
+    .site-menu {
+        display: none;
+    }
+
+    .desktop-nav {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: var(--space-4);
+        margin-left: auto;
+    }
+
+    .desktop-nav a {
+        color: var(--nav-text);
+        text-decoration: none;
+    }
+
+    .desktop-nav a:hover {
+        color: var(--nav-hover);
+    }
+}
+
+/* ================================
+   Home Page Video
+   ================================ */
+
+main > h1 {
+    text-align: center;
+}
+
+.home-video {
+    width: 100%;
+    max-width: 960px;
+    margin-inline: auto;
+}
+
+.home-video iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.home-video figcaption {
+    margin-block-start: var(--space-2);
+}
+
+/* ================================
+   Site Footer
+   ================================ */
+
+.site-footer {
+    margin-block-start: var(--section-spacing);
+    padding: var(--content-padding);
+    color: var(--alternate-text);
+    background: var(--alternate-background);
+    border-top: 0;
+}
+
+.site-footer .inner-content {
+    width: 100%;
+    max-width: var(--page-width);
+    margin-inline: auto;
+    display: grid;
+    gap: var(--space-2);
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.footer-nav a {
+    color: var(--alternate-action);
+}
+
+.footer-nav a:hover {
+    color: var(--alternate-action-hover);
+}
+
+@media (min-width: 768px) {
+    .site-footer .inner-content {
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: var(--space-6);
+    }
+}

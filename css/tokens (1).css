@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&family=Bruno+Ace+SC:wght@400&display=swap");
+
+/* Project 4 design system. Load tokens.css before style.css. */
+:root {
+  /* Palette swatches */
+  --greyscale-100: #FFFFFF;
+  --greyscale-200: #E0E0E0;
+  --greyscale-300: #C0C0C0;
+  --greyscale-400: #A0A0A0;
+  --greyscale-500: #808080;
+  --greyscale-600: #606060;
+  --greyscale-700: #404040;
+  --greyscale-800: #202020;
+  --greyscale-900: #000000;
+  --primary-100: #D9E5FF;
+  --primary-200: #A3BFFE;
+  --primary-300: #7C9AE2;
+  --primary-400: #6C88CE;
+  --primary-500: #5C77BA;
+  --primary-600: #4D66A7;
+  --primary-700: #3E5693;
+  --primary-800: #304681;
+  --primary-900: #22366E;
+  --secondary-100: #D8E5FF;
+  --secondary-200: #B3C5EB;
+  --secondary-300: #93A6CE;
+  --secondary-400: #7588B1;
+  --secondary-500: #586B95;
+  --secondary-600: #3C4F7A;
+  --secondary-700: #32436C;
+  --secondary-800: #27385E;
+  --secondary-900: #1E2D50;
+  --action-100: #CAEAFF;
+  --action-200: #84CFFF;
+  --action-300: #00B3FF;
+  --action-400: #009EE2;
+  --action-500: #008AC6;
+  --action-600: #0077AB;
+  --action-700: #006390;
+  --action-800: #005176;
+  --action-900: #003F5E;
+  --accent-100: #DFE2FF;
+  --accent-200: #B7BBFF;
+  --accent-300: #9599DF;
+  --accent-400: #7577BF;
+  --accent-500: #5757A0;
+  --accent-600: #3B3882;
+  --accent-700: #231764;
+  --accent-800: #1A0B55;
+  --accent-900: #120146;
+  --neutral-100: #E0E2FF;
+  --neutral-200: #B4B7F3;
+  --neutral-300: #8E90CE;
+  --neutral-400: #6A6BAA;
+  --neutral-500: #494886;
+  --neutral-600: #2B2564;
+  --neutral-700: #120043;
+  --neutral-800: #0C0034;
+  --neutral-900: #070026;
+  --brand-100: #DCE3FF;
+  --brand-200: #BAC7FF;
+  --brand-300: #99AAFF;
+  --brand-400: #8595E7;
+  --brand-500: #7180CF;
+  --brand-600: #5F6CB7;
+  --brand-700: #4C58A0;
+  --brand-800: #3B4589;
+  --brand-900: #2B3273;
+
+  /* Colors assigned to uses */
+  --card-heading: var(--card-text);
+  --primary-background: var(--secondary-900);
+  --primary-text: var(--greyscale-300);
+  --alternate-background: var(--secondary-800);
+  --alternate-text: var(--greyscale-200);
+  --action: var(--action-200);
+  --action-hover: var(--action-400);
+  --alternate-action: var(--action-200);
+  --alternate-action-hover: var(--accent-100);
+  --focus-ring: var(--brand-300);
+  --button-background: #00B3FF;
+  --button-text: var(--greyscale-800);
+  --button-hover-background: var(--action-600);
+  --button-hover-text: var(--greyscale-100);
+  --nav-background: var(--primary-background);
+  --nav-text: var(--action);
+  --nav-hover: var(--action-hover);
+  --nav-current: var(--brand-300);
+  --card-background: var(--accent-800);
+  --card-text: var(--greyscale-100);
+  --card-border: var(--neutral-400);
+  --icon-color: var(--primary-text);
+
+  /* Elevation and depth */
+  --box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  --border-width: 0px;
+  --border-style: double;
+  --border-color: var(--card-border);
+  --radius-small: 6px;
+  --radius-large: 10px;
+
+  /* Typography */
+  --text-size-xs: clamp(0.56278rem, calc(0.75087rem - 0.28214vw), 0.69444rem);
+  --text-size-sm: clamp(0.75019rem, calc(0.86897rem - 0.17817vw), 0.83333rem);
+  --text-size-md: 1rem;
+  --text-size-lg: clamp(1.2rem, calc(1.143rem + 0.285vw), 1.333rem);
+  --text-size-xl: clamp(1.44rem, calc(1.29562rem + 0.72191vw), 1.77689rem);
+  --text-size-2xl: clamp(1.728rem, calc(1.45346rem + 1.3727vw), 2.36859rem);
+  --text-size-3xl: clamp(2.0736rem, calc(1.60914rem + 2.32229vw), 3.15733rem);
+  --base-family: "Inter", sans-serif;
+  --headings-family: "Bruno Ace SC", sans-serif;
+  --base-weight: 400;
+  --headings-weight: 700;
+  --line-height-base: 1.5;
+  --line-height-headings: 1;
+
+  /* Spacing and layout. Rem sizes follow the html base. */
+  --space-unit: 0.25rem;
+  --space-1: calc(var(--space-unit) * 1);
+  --space-2: calc(var(--space-unit) * 2);
+  --space-3: calc(var(--space-unit) * 3);
+  --space-4: calc(var(--space-unit) * 4);
+  --space-6: calc(var(--space-unit) * 6);
+  --space-8: calc(var(--space-unit) * 8);
+  --space-12: calc(var(--space-unit) * 12);
+  --space-16: calc(var(--space-unit) * 16);
+  --space-24: calc(var(--space-unit) * 24);
+  --space-32: calc(var(--space-unit) * 32);
+  --page-width: 1120px;
+  --grid-gap: var(--space-6);
+  --content-padding: clamp(1.5rem, calc(1.28571rem + 1.07143vw), 2rem);
+  --section-spacing: clamp(3rem, calc(2.57143rem + 2.14286vw), 4rem);
+}
+
+/* Root interpolation from 320px to 1200px. */
+html { font-size: clamp(16px, calc(15.27273px + 0.22727vw), 18px); }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--base-family); font-weight: var(--base-weight); font-size: var(--text-size-md); line-height: var(--line-height-base); color: var(--primary-text); background: var(--primary-background); overflow-wrap: anywhere; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--headings-family); font-weight: var(--headings-weight); line-height: var(--line-height-headings); margin-block: 0 var(--space-4); }
+h1 { font-size: var(--text-size-3xl); }
+h2 { font-size: var(--text-size-2xl); }
+h3 { font-size: var(--text-size-lg); }
+h4 { font-size: var(--text-size-md); }
+h5 { font-size: var(--text-size-sm); }
+h6 { font-size: var(--text-size-xs); }
+small { font-size: var(--text-size-sm); }
+p, ul, ol { margin-block: 0 var(--space-4); }
+a { color: var(--action); text-decoration: underline; text-underline-offset: .18em; }
+a:hover { color: var(--action-hover); }
+:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 4px; }
+.container { width: 100%; max-width: var(--page-width); padding-inline: var(--content-padding); margin-inline: auto; }
+.design-section { padding-block: var(--section-spacing); }
+.site-footer { border-top: 1px solid var(--border-color); margin-block-start: var(--section-spacing); padding: var(--content-padding); }
+.alternate { color: var(--alternate-text); background: var(--alternate-background); }
+.alternate a { color: var(--alternate-action); }
+.alternate a:hover { color: var(--alternate-action-hover); }
+
+.site-nav { display: flex; flex-wrap: wrap; gap: var(--space-4); padding: var(--space-4); background: var(--nav-background); }
+.site-title { color: var(--brand-300); font-family: var(--headings-family); font-weight: var(--headings-weight); margin-inline-end: auto; }
+.site-nav a { color: var(--nav-text); }
+.site-nav a:hover { color: var(--nav-hover); }
+.site-nav [aria-current="page"] { color: var(--nav-current); font-weight: var(--headings-weight); text-decoration-thickness: .18em; }
+
+button, .button {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  font: inherit; padding: var(--space-3) var(--space-4);
+  color: var(--button-text); background: var(--button-background); border: var(--border-width) var(--border-style) var(--border-color);
+  border-radius: var(--radius-small);
+  text-decoration: none; cursor: pointer;
+}
+button:hover, .button:hover { color: var(--button-hover-text); background: var(--button-hover-background); }
+
+.card {
+  color: var(--card-text);
+  background: var(--card-background);
+  border: var(--border-width) var(--border-style) var(--border-color);
+  box-shadow: var(--box-shadow);
+  border-radius: var(--radius-large);
+  padding: var(--content-padding);
+}
+.card:has(> img) { padding: 0; overflow: hidden; }
+.card > img { display: block; width: 100%; height: auto; }
+.card-content { padding: var(--content-padding); }
+.card h2, .card h3 { color: var(--card-heading); }
+.card a { color: var(--alternate-action); }
+.card a:hover { color: var(--alternate-action-hover); }
+
+.icon { width: 1em; height: 1em; color: var(--icon-color); vertical-align: -.125em; flex: 0 0 auto; } button .icon, .button .icon { color: inherit; }
