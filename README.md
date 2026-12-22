@@ -1,13 +1,24 @@
-# base-website
-This template is meant to help jumpstart website projects. It's designed for vanilla HTML/CSS/JS websites.
+# Alien Worlds
 
-A great addition to this is to use the [Design system form](https://profstein.github.io/design-system-form/project-4.html) to help you create some styling tokens and a design.md file.
+Alien Worlds is an educational website about NASA's search for planets beyond our solar system and the study of worlds that may have conditions suitable for life. It introduces exoplanets and highlights three examples: Proxima Centauri b, TRAPPIST-1e, and LHS 1140 b.
 
-Save the tokens.css in the __css__ folder, remember to link it in the head. The design.md file can go right in the root.
+## Pages
 
-## Images and Media
+- **Home** (`index.html`): Introduces the site and features a NASA Science video about exoplanets.
+- **About** (`about.html`): Describes NASA's search for habitable worlds, features an exoplanet video, and links to NASA's exoplanet information.
+- **Proxima Centauri b** (`proxima.html`): Presents information about the planet, an attributed image, a video, and links to further reading.
+- **TRAPPIST-1e** (`trappist.html`): Presents information about the planet, an attributed image, a video, and links to further reading.
+- **LHS 1140 b** (`lhs.html`): Presents information about the planet, an attributed image, a video, and links to further reading.
 
-There are no images and media with this template. Typically you'll create a folder or folders for these. Some common names are
+Planet pages include NASA Exoplanet Catalog and Wikipedia links. Image and video credits are provided alongside the media.
 
-- __images__ or __img__ for images
-- __media__ for media, can include images and also audio and video and other files (3D etc). If you have a lot of files, then organize with subfolders.
+## View the site
+
+Open `index.html` in a web browser. The site is built from static HTML, CSS, and JavaScript and does not require a build step. An internet connection is needed to load the embedded YouTube videos.
+
+## Project files
+
+- `css/tokens (1).css` — design-system color, typography, spacing, and component custom properties.
+- `css/styles.css` — shared and page-specific styles.
+- `images/` — planet images used on the planet pages.
+- `js/` — JavaScript files used by the site.
